@@ -6,8 +6,8 @@ mPython掌控板是一块MicroPython微控制器板，它集成ESP32高性能双
 # [开始使用](https://mpython.readthedocs.io/zh/latest/)
 
 # 软件下载
-## [mpythonX](https://mpython.readthedocs.io/zh/latest/board/mpythonX.html)
-## mixly
-## mind+
+* [mpythonX](https://mpython.readthedocs.io/zh/latest/board/mpythonX.html)
+* mixly
+* mind+
 
 # [如何构建](https://github.com/micropython/micropython/tree/master/ports/esp32)
